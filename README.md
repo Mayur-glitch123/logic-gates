@@ -1,2 +1,2 @@
-# logic-gates
+# temperature exchange
 my first bithub repository 
